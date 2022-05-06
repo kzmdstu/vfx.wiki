@@ -19,14 +19,14 @@
 * Fur는 두피와 다르게 변형되는 오브젝트라서 parent할 수 없다. 
 * Maya에서 기존의 애니메이션을 모두 101frame 에서 시작하게 미루고 1frame 에서 T-pose로 만들어서 서서히 애니메이션 시작 위치로 변하게 만들어 주었다. 
 
-### Maya MEL스크립트 - 모든 애니메이션을 101frame에서 시작하게 미루기 
+### Maya MEL - 모든 애니메이션을 101frame에서 시작하게 미루기 
 ```
 select -all;
 keyframe -edit -includeUpperBound true -relative -option over -timeChange 100;
 select -cl
 
 ```
-### Maya Python스크립트 - 선택한 캐릭터를 1frame에서 T-pose취하게 만들기
+### Maya Python - 선택한 캐릭터를 1frame에서 T-pose취하게 만들기
 ```
 import maya.cmds as cmds
 
